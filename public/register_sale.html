@@ -1,0 +1,35 @@
+<!-- register_sale.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registrar venta - SAVi</title>
+  <link rel="stylesheet" href="register_sale.css" />
+</head>
+<body>
+  <h1>Registrar venta</h1>
+
+  <form id="saleForm">
+    <div class="row">
+      <label>Producto
+        <select id="producto"></select>
+      </label>
+      <label>Cantidad
+        <input type="number" id="cantidad" min="1" value="1" />
+      </label>
+      <button type="button" id="addItem">Agregar al carro</button>
+    </div>
+    <table id="cartTable">
+      <thead>
+        <tr><th>Producto</th><th>Cantidad</th><th>Precio</th><th>Subtotal</th><th></th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <div class="total">Total: $<span id="total">0</span></div>
+    <button type="submit">Registrar venta</button>
+  </form>
+
+  <p id="msg"></p>
+  <script src="register_sale.js"></script>
+</body>
+</html>
