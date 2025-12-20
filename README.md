@@ -1,0 +1,1 @@
+Para la ejecución del código se debe crear una base de datos MySQL llamada savi_db e inicializar el servidor express, una vez esté todo correcto se ejecuta el archivo index.html y desade allí se puede usar la aplicación
